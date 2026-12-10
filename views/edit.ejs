@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit User</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="m-0">
+    <div class="w-full min-h-screen bg-zinc-900 flex flex-col items-center justify-center text-white">
+        <form action="/update/<%= user._id %>" method="post" class="flex flex-col gap-4">
+            <h1 class="text-4xl tracking-tighter mb-4">Edit User</h1>
+
+            <input type="text" name="name" value="<%= user.name %>" required
+                class="w-80 h-12 rounded-lg bg-zinc-800 px-4 outline-none focus:ring-2 focus:ring-blue-500">
+
+            <input type="email" name="email" value="<%= user.email %>" required
+                class="w-80 h-12 rounded-lg bg-zinc-800 px-4 outline-none focus:ring-2 focus:ring-blue-500">
+
+            <input type="text" name="image" value="<%= user.image %>"
+                class="w-80 h-12 rounded-lg bg-zinc-800 px-4 outline-none focus:ring-2 focus:ring-blue-500">
+
+            <input type="submit" value="Update User"
+                class="w-80 h-12 rounded-lg bg-blue-500 hover:bg-blue-600 cursor-pointer">
+        </form>
+    </div>
+</body>
+</html>
