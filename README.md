@@ -1,73 +1,53 @@
 # User CRUD App
 
-A simple user management app built with **Node.js, Express, MongoDB and EJS**. You can add users, view them as cards, edit their details and delete them.
+A small user-management app that demonstrates basic create, read, update, and delete operations using **Node.js, Express, MongoDB, Mongoose, EJS, and Tailwind CSS**.
 
 ## Features
 
-- **Create** – add a user with a name, email and image URL
-- **Read** – see all users as cards with their image
-- **Update** – edit any user's details
-- **Delete** – remove a user
-- Dark UI styled with Tailwind CSS
-- Shows the first letter of the name when a user has no image
+- Create users with a name, email, and image URL
+- View users as cards
+- Edit and delete user records
+- Display an initial when no image is provided
+- Dark, responsive interface
 
-## Tech Stack
+## Stack
 
-- Node.js
-- Express.js
-- MongoDB + Mongoose
-- EJS (templating)
+- Node.js and Express
+- MongoDB and Mongoose
+- EJS templates
 - Tailwind CSS
 
-## Project Structure
-
-```
-practice/
-├── model/
-│   └── user.js        # Mongoose user schema
-├── views/
-│   ├── index.ejs      # Add user form
-│   ├── read.ejs       # All users page
-│   └── edit.ejs       # Edit user form
-├── public/            # Static files
-├── index.js           # Express server and routes
-└── package.json
-```
-
-## Getting Started
+## Run locally
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) installed
-- [MongoDB](https://www.mongodb.com/try/download/community) running locally on port `27017`
+- Node.js and npm
+- MongoDB running locally on the default port, `27017`
 
-### Installation
+### Setup
 
 ```bash
 git clone https://github.com/2432594pushpendra-creator/user-crud-app.git
 cd user-crud-app
 npm install
-```
-
-### Run the app
-
-```bash
 node index.js
 ```
 
-Then open **http://localhost:3000** in your browser.
+Open <http://localhost:3000>.
 
 ## Routes
 
-| Method | Route          | Description                 |
-|--------|----------------|-----------------------------|
-| GET    | `/`            | Add user form               |
-| POST   | `/create`      | Save a new user             |
-| GET    | `/read`        | Show all users              |
-| GET    | `/edit/:id`    | Show edit form for a user   |
-| POST   | `/update/:id`  | Save changes to a user      |
-| GET    | `/delete/:id`  | Delete a user               |
+| Method | Path | Purpose |
+| --- | --- | --- |
+| GET | `/` | Show the user form |
+| POST | `/create` | Create a user |
+| GET | `/read` | List users |
+| GET | `/edit/:id` | Show the edit form |
+| POST | `/update/:id` | Update a user |
+| GET | `/delete/:id` | Delete a user |
+
+This is a learning project, not a production-ready user-management service. The delete route currently uses GET; use a state-changing HTTP method and add authorization before deploying publicly.
 
 ## Author
 
-**Pushpendra** – [GitHub](https://github.com/2432594pushpendra-creator)
+Pushpendra Singh · [GitHub](https://github.com/2432594pushpendra-creator)
